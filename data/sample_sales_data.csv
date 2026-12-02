@@ -1,0 +1,651 @@
+Order_ID,Order_Date,Product,Category,Quantity,Unit_Price,Discount,Region,City,Revenue
+ORD10001,2025-08-27,Wireless Mouse,Electronics,3,650,0.1,West,Mumbai,1755.0
+ORD10002,2025-02-04,Notebook Set,Stationery,3,280,0.1,South,Hyderabad,756.0
+ORD10003,2025-07-07,Desk Lamp,Home Office,1,950,0.0,West,Pune,950.0
+ORD10004,2025-12-05,Bluetooth Speaker,Electronics,4,2400,0.1,North,Jaipur,8640.0
+ORD10005,2025-06-14,Backpack,Lifestyle,2,1600,0.05,East,Guwahati,3040.0
+ORD10006,2025-10-30,Wireless Mouse,Electronics,2,650,0.1,Central,Indore,1170.0
+ORD10007,2025-01-25,Desk Lamp,Home Office,5,950,0.1,South,Hyderabad,4275.0
+ORD10008,2025-03-13,Desk Lamp,Home Office,2,950,0.0,West,Pune,1900.0
+ORD10009,2025-09-29,Backpack,Lifestyle,4,1600,0.05,North,Jaipur,6080.0
+ORD10010,2025-04-29,Monitor Stand,Home Office,5,1450,0.0,East,Bhubaneswar,7250.0
+ORD10011,2025-06-18,Desk Lamp,Home Office,1,950,0.0,North,Delhi,950.0
+ORD10012,2025-09-02,USB-C Hub,Electronics,5,1850,0.1,East,Bhubaneswar,8325.0
+ORD10013,2025-02-05,Notebook Set,Stationery,2,280,0.1,West,Pune,504.0
+ORD10014,2025-05-22,Office Chair,Home Office,5,6200,0.05,Central,Bhopal,29450.0
+ORD10015,2025-10-31,Notebook Set,Stationery,1,280,0.0,North,Chandigarh,280.0
+ORD10016,2025-08-31,Desk Lamp,Home Office,3,950,0.1,West,Ahmedabad,2565.0
+ORD10017,2025-07-04,Backpack,Lifestyle,3,1600,0.0,East,Kolkata,4800.0
+ORD10018,2025-09-01,Keyboard,Electronics,4,1200,0.05,East,Bhubaneswar,4560.0
+ORD10019,2025-07-29,Wireless Mouse,Electronics,4,650,0.05,West,Mumbai,2470.0
+ORD10020,2025-04-21,Backpack,Lifestyle,4,1600,0.0,West,Mumbai,6400.0
+ORD10021,2025-04-11,Monitor Stand,Home Office,3,1450,0.1,South,Chennai,3915.0
+ORD10022,2025-01-22,USB-C Hub,Electronics,5,1850,0.0,Central,Bhopal,9250.0
+ORD10023,2025-02-16,Water Bottle,Lifestyle,3,450,0.1,West,Ahmedabad,1215.0
+ORD10024,2025-05-29,Notebook Set,Stationery,3,280,0.0,East,Guwahati,840.0
+ORD10025,2025-02-08,Bluetooth Speaker,Electronics,1,2400,0.05,North,Chandigarh,2280.0
+ORD10026,2025-02-28,Water Bottle,Lifestyle,5,450,0.0,West,Pune,2250.0
+ORD10027,2025-06-30,Water Bottle,Lifestyle,3,450,0.0,West,Mumbai,1350.0
+ORD10028,2025-08-19,Bluetooth Speaker,Electronics,4,2400,0.0,West,Pune,9600.0
+ORD10029,2025-05-04,Bluetooth Speaker,Electronics,5,2400,0.1,North,Jaipur,10800.0
+ORD10030,2025-04-08,Notebook Set,Stationery,4,280,0.1,East,Guwahati,1008.0
+ORD10031,2025-10-15,USB-C Hub,Electronics,3,1850,0.0,West,Mumbai,5550.0
+ORD10032,2025-11-26,Wireless Mouse,Electronics,1,650,0.0,East,Bhubaneswar,650.0
+ORD10033,2025-10-23,Desk Lamp,Home Office,3,950,0.0,South,Bengaluru,2850.0
+ORD10034,2025-10-04,Office Chair,Home Office,3,6200,0.0,North,Chandigarh,18600.0
+ORD10035,2025-02-21,Bluetooth Speaker,Electronics,3,2400,0.05,West,Pune,6840.0
+ORD10036,2025-06-01,Wireless Mouse,Electronics,4,650,0.0,West,Mumbai,2600.0
+ORD10037,2025-08-30,Keyboard,Electronics,1,1200,0.0,South,Chennai,1200.0
+ORD10038,2025-03-04,Backpack,Lifestyle,2,1600,0.05,West,Ahmedabad,3040.0
+ORD10039,2025-08-12,Water Bottle,Lifestyle,3,450,0.0,South,Chennai,1350.0
+ORD10040,2025-06-26,Monitor Stand,Home Office,3,1450,0.0,East,Guwahati,4350.0
+ORD10041,2025-09-02,USB-C Hub,Electronics,3,1850,0.1,East,Kolkata,4995.0
+ORD10042,2025-06-22,Backpack,Lifestyle,5,1600,0.0,East,Kolkata,8000.0
+ORD10043,2025-11-07,Backpack,Lifestyle,3,1600,0.0,East,Bhubaneswar,4800.0
+ORD10044,2025-11-24,Office Chair,Home Office,3,6200,0.05,North,Delhi,17670.0
+ORD10045,2025-09-01,Bluetooth Speaker,Electronics,4,2400,0.0,North,Delhi,9600.0
+ORD10046,2025-09-23,Notebook Set,Stationery,5,280,0.0,West,Ahmedabad,1400.0
+ORD10047,2025-12-22,Notebook Set,Stationery,2,280,0.0,Central,Bhopal,560.0
+ORD10048,2025-05-16,Backpack,Lifestyle,2,1600,0.1,East,Guwahati,2880.0
+ORD10049,2025-03-15,Monitor Stand,Home Office,5,1450,0.0,South,Bengaluru,7250.0
+ORD10050,2025-04-04,Backpack,Lifestyle,5,1600,0.0,Central,Nagpur,8000.0
+ORD10051,2025-04-20,Backpack,Lifestyle,3,1600,0.15,North,Delhi,4080.0
+ORD10052,2025-10-01,Office Chair,Home Office,5,6200,0.1,North,Chandigarh,27900.0
+ORD10053,2025-06-21,Keyboard,Electronics,2,1200,0.1,East,Bhubaneswar,2160.0
+ORD10054,2025-05-17,Notebook Set,Stationery,5,280,0.05,East,Kolkata,1330.0
+ORD10055,2025-01-02,Bluetooth Speaker,Electronics,5,2400,0.0,South,Chennai,12000.0
+ORD10056,2025-10-31,Keyboard,Electronics,5,1200,0.0,North,Delhi,6000.0
+ORD10057,2025-09-20,Bluetooth Speaker,Electronics,5,2400,0.0,East,Kolkata,12000.0
+ORD10058,2025-10-11,Bluetooth Speaker,Electronics,2,2400,0.0,Central,Nagpur,4800.0
+ORD10059,2025-12-08,Water Bottle,Lifestyle,1,450,0.0,North,Delhi,450.0
+ORD10060,2025-09-05,Keyboard,Electronics,5,1200,0.0,North,Delhi,6000.0
+ORD10061,2025-10-07,Monitor Stand,Home Office,3,1450,0.0,West,Ahmedabad,4350.0
+ORD10062,2025-09-19,Office Chair,Home Office,1,6200,0.0,North,Chandigarh,6200.0
+ORD10063,2025-07-27,Water Bottle,Lifestyle,5,450,0.0,North,Chandigarh,2250.0
+ORD10064,2025-06-28,Bluetooth Speaker,Electronics,3,2400,0.15,North,Jaipur,6120.0
+ORD10065,2025-12-17,Backpack,Lifestyle,5,1600,0.0,South,Bengaluru,8000.0
+ORD10066,2025-08-20,Backpack,Lifestyle,5,1600,0.0,North,Delhi,8000.0
+ORD10067,2025-01-03,Desk Lamp,Home Office,5,950,0.05,East,Kolkata,4512.5
+ORD10068,2025-10-21,Monitor Stand,Home Office,3,1450,0.1,West,Pune,3915.0
+ORD10069,2025-08-31,Office Chair,Home Office,1,6200,0.1,North,Delhi,5580.0
+ORD10070,2025-03-26,Desk Lamp,Home Office,2,950,0.05,East,Bhubaneswar,1805.0
+ORD10071,2025-10-02,Monitor Stand,Home Office,4,1450,0.0,Central,Bhopal,5800.0
+ORD10072,2025-06-05,Bluetooth Speaker,Electronics,1,2400,0.1,Central,Indore,2160.0
+ORD10073,2025-07-13,USB-C Hub,Electronics,2,1850,0.0,East,Guwahati,3700.0
+ORD10074,2025-10-26,Desk Lamp,Home Office,5,950,0.0,Central,Bhopal,4750.0
+ORD10075,2025-05-11,Water Bottle,Lifestyle,1,450,0.1,East,Kolkata,405.0
+ORD10076,2025-02-22,Bluetooth Speaker,Electronics,5,2400,0.0,Central,Nagpur,12000.0
+ORD10077,2025-07-30,Keyboard,Electronics,1,1200,0.0,South,Bengaluru,1200.0
+ORD10078,2025-01-21,Wireless Mouse,Electronics,1,650,0.0,West,Mumbai,650.0
+ORD10079,2025-07-08,Water Bottle,Lifestyle,4,450,0.0,East,Guwahati,1800.0
+ORD10080,2025-07-04,Bluetooth Speaker,Electronics,4,2400,0.1,Central,Nagpur,8640.0
+ORD10081,2025-06-29,Backpack,Lifestyle,1,1600,0.0,North,Delhi,1600.0
+ORD10082,2025-07-28,USB-C Hub,Electronics,5,1850,0.0,West,Pune,9250.0
+ORD10083,2025-12-04,Wireless Mouse,Electronics,3,650,0.0,South,Chennai,1950.0
+ORD10084,2025-01-19,Office Chair,Home Office,3,6200,0.0,North,Chandigarh,18600.0
+ORD10085,2025-10-20,Office Chair,Home Office,5,6200,0.15,Central,Bhopal,26350.0
+ORD10086,2025-10-12,Office Chair,Home Office,4,6200,0.1,East,Bhubaneswar,22320.0
+ORD10087,2025-10-29,Desk Lamp,Home Office,3,950,0.0,North,Chandigarh,2850.0
+ORD10088,2025-06-18,Office Chair,Home Office,4,6200,0.05,Central,Indore,23560.0
+ORD10089,2025-01-23,USB-C Hub,Electronics,1,1850,0.0,South,Chennai,1850.0
+ORD10090,2025-03-26,Water Bottle,Lifestyle,2,450,0.0,West,Pune,900.0
+ORD10091,2025-06-08,Desk Lamp,Home Office,2,950,0.05,South,Chennai,1805.0
+ORD10092,2025-12-13,USB-C Hub,Electronics,4,1850,0.0,West,Ahmedabad,7400.0
+ORD10093,2025-06-18,Desk Lamp,Home Office,3,950,0.1,South,Bengaluru,2565.0
+ORD10094,2025-10-21,Notebook Set,Stationery,3,280,0.05,South,Bengaluru,798.0
+ORD10095,2025-03-06,Wireless Mouse,Electronics,4,650,0.0,South,Bengaluru,2600.0
+ORD10096,2025-11-11,Notebook Set,Stationery,5,280,0.05,East,Kolkata,1330.0
+ORD10097,2025-08-15,Notebook Set,Stationery,4,280,0.0,North,Jaipur,1120.0
+ORD10098,2025-02-20,Monitor Stand,Home Office,5,1450,0.1,West,Ahmedabad,6525.0
+ORD10099,2025-06-12,Water Bottle,Lifestyle,4,450,0.1,East,Guwahati,1620.0
+ORD10100,2025-04-03,Monitor Stand,Home Office,4,1450,0.0,North,Jaipur,5800.0
+ORD10101,2025-03-03,Backpack,Lifestyle,1,1600,0.05,West,Mumbai,1520.0
+ORD10102,2025-06-20,Backpack,Lifestyle,4,1600,0.1,East,Bhubaneswar,5760.0
+ORD10103,2025-07-08,Monitor Stand,Home Office,3,1450,0.05,West,Mumbai,4132.5
+ORD10104,2025-02-13,Monitor Stand,Home Office,4,1450,0.0,Central,Bhopal,5800.0
+ORD10105,2025-09-24,Water Bottle,Lifestyle,3,450,0.1,West,Mumbai,1215.0
+ORD10106,2025-05-02,Notebook Set,Stationery,4,280,0.1,West,Ahmedabad,1008.0
+ORD10107,2025-10-18,Notebook Set,Stationery,2,280,0.0,South,Chennai,560.0
+ORD10108,2025-02-23,Keyboard,Electronics,1,1200,0.0,Central,Nagpur,1200.0
+ORD10109,2025-02-16,Desk Lamp,Home Office,4,950,0.05,South,Hyderabad,3610.0
+ORD10110,2025-10-12,Monitor Stand,Home Office,4,1450,0.0,South,Bengaluru,5800.0
+ORD10111,2025-01-02,Notebook Set,Stationery,4,280,0.15,Central,Indore,952.0
+ORD10112,2025-11-07,Keyboard,Electronics,5,1200,0.0,South,Bengaluru,6000.0
+ORD10113,2025-01-12,Water Bottle,Lifestyle,4,450,0.0,East,Kolkata,1800.0
+ORD10114,2025-10-29,Water Bottle,Lifestyle,3,450,0.0,West,Mumbai,1350.0
+ORD10115,2025-01-05,Bluetooth Speaker,Electronics,2,2400,0.1,East,Guwahati,4320.0
+ORD10116,2025-02-10,Desk Lamp,Home Office,2,950,0.1,East,Guwahati,1710.0
+ORD10117,2025-10-11,Notebook Set,Stationery,5,280,0.0,South,Bengaluru,1400.0
+ORD10118,2025-08-31,Monitor Stand,Home Office,1,1450,0.0,North,Jaipur,1450.0
+ORD10119,2025-11-12,Notebook Set,Stationery,1,280,0.0,Central,Indore,280.0
+ORD10120,2025-10-11,Keyboard,Electronics,5,1200,0.1,Central,Bhopal,5400.0
+ORD10121,2025-11-28,USB-C Hub,Electronics,1,1850,0.0,West,Mumbai,1850.0
+ORD10122,2025-08-10,Wireless Mouse,Electronics,5,650,0.0,Central,Nagpur,3250.0
+ORD10123,2025-03-31,USB-C Hub,Electronics,1,1850,0.1,Central,Nagpur,1665.0
+ORD10124,2025-10-09,Monitor Stand,Home Office,5,1450,0.1,North,Chandigarh,6525.0
+ORD10125,2025-06-16,Water Bottle,Lifestyle,2,450,0.0,North,Chandigarh,900.0
+ORD10126,2025-09-29,Backpack,Lifestyle,3,1600,0.1,East,Bhubaneswar,4320.0
+ORD10127,2025-10-24,Water Bottle,Lifestyle,4,450,0.0,North,Delhi,1800.0
+ORD10128,2025-09-17,USB-C Hub,Electronics,3,1850,0.05,North,Chandigarh,5272.5
+ORD10129,2025-01-26,Backpack,Lifestyle,4,1600,0.0,North,Delhi,6400.0
+ORD10130,2025-09-16,Office Chair,Home Office,3,6200,0.0,East,Kolkata,18600.0
+ORD10131,2025-05-18,Desk Lamp,Home Office,5,950,0.0,North,Jaipur,4750.0
+ORD10132,2025-08-21,Desk Lamp,Home Office,5,950,0.0,South,Bengaluru,4750.0
+ORD10133,2025-07-17,USB-C Hub,Electronics,2,1850,0.05,Central,Indore,3515.0
+ORD10134,2025-08-25,Notebook Set,Stationery,3,280,0.0,South,Hyderabad,840.0
+ORD10135,2025-09-10,Water Bottle,Lifestyle,3,450,0.0,East,Kolkata,1350.0
+ORD10136,2025-02-18,Keyboard,Electronics,5,1200,0.0,Central,Bhopal,6000.0
+ORD10137,2025-10-14,Notebook Set,Stationery,4,280,0.05,East,Guwahati,1064.0
+ORD10138,2025-05-30,Water Bottle,Lifestyle,5,450,0.05,North,Delhi,2137.5
+ORD10139,2025-12-02,Notebook Set,Stationery,1,280,0.0,South,Bengaluru,280.0
+ORD10140,2025-03-24,Water Bottle,Lifestyle,1,450,0.05,North,Jaipur,427.5
+ORD10141,2025-07-19,Backpack,Lifestyle,4,1600,0.05,West,Pune,6080.0
+ORD10142,2025-10-15,Bluetooth Speaker,Electronics,2,2400,0.0,South,Bengaluru,4800.0
+ORD10143,2025-07-12,Backpack,Lifestyle,2,1600,0.0,West,Ahmedabad,3200.0
+ORD10144,2025-11-20,Desk Lamp,Home Office,1,950,0.0,East,Guwahati,950.0
+ORD10145,2025-04-09,Desk Lamp,Home Office,4,950,0.0,East,Bhubaneswar,3800.0
+ORD10146,2025-06-30,Office Chair,Home Office,1,6200,0.0,South,Chennai,6200.0
+ORD10147,2025-10-27,Office Chair,Home Office,1,6200,0.0,Central,Indore,6200.0
+ORD10148,2025-03-05,Bluetooth Speaker,Electronics,4,2400,0.05,East,Kolkata,9120.0
+ORD10149,2025-06-09,Monitor Stand,Home Office,5,1450,0.1,North,Jaipur,6525.0
+ORD10150,2025-02-26,Bluetooth Speaker,Electronics,2,2400,0.0,West,Pune,4800.0
+ORD10151,2025-07-03,Backpack,Lifestyle,5,1600,0.15,South,Bengaluru,6800.0
+ORD10152,2025-04-24,Desk Lamp,Home Office,4,950,0.05,East,Guwahati,3610.0
+ORD10153,2025-12-04,Desk Lamp,Home Office,4,950,0.0,South,Hyderabad,3800.0
+ORD10154,2025-07-11,USB-C Hub,Electronics,3,1850,0.0,West,Mumbai,5550.0
+ORD10155,2025-12-02,Water Bottle,Lifestyle,5,450,0.05,Central,Bhopal,2137.5
+ORD10156,2025-12-28,Office Chair,Home Office,4,6200,0.0,Central,Bhopal,24800.0
+ORD10157,2025-04-30,Office Chair,Home Office,1,6200,0.1,South,Chennai,5580.0
+ORD10158,2025-06-21,Water Bottle,Lifestyle,5,450,0.0,East,Kolkata,2250.0
+ORD10159,2025-12-10,USB-C Hub,Electronics,1,1850,0.0,Central,Bhopal,1850.0
+ORD10160,2025-06-28,USB-C Hub,Electronics,5,1850,0.0,North,Jaipur,9250.0
+ORD10161,2025-04-09,Wireless Mouse,Electronics,2,650,0.1,North,Chandigarh,1170.0
+ORD10162,2025-08-25,Notebook Set,Stationery,3,280,0.1,East,Guwahati,756.0
+ORD10163,2025-09-22,Notebook Set,Stationery,2,280,0.0,North,Chandigarh,560.0
+ORD10164,2025-11-05,Bluetooth Speaker,Electronics,2,2400,0.1,Central,Indore,4320.0
+ORD10165,2025-05-16,Notebook Set,Stationery,3,280,0.1,Central,Bhopal,756.0
+ORD10166,2025-11-07,Backpack,Lifestyle,2,1600,0.0,North,Jaipur,3200.0
+ORD10167,2025-07-08,Office Chair,Home Office,1,6200,0.0,East,Guwahati,6200.0
+ORD10168,2025-08-19,Monitor Stand,Home Office,2,1450,0.0,West,Mumbai,2900.0
+ORD10169,2025-04-05,Bluetooth Speaker,Electronics,1,2400,0.1,North,Chandigarh,2160.0
+ORD10170,2025-04-23,Water Bottle,Lifestyle,1,450,0.0,East,Bhubaneswar,450.0
+ORD10171,2025-03-04,Water Bottle,Lifestyle,4,450,0.05,South,Hyderabad,1710.0
+ORD10172,2025-08-15,Monitor Stand,Home Office,5,1450,0.1,Central,Indore,6525.0
+ORD10173,2025-07-08,Notebook Set,Stationery,4,280,0.15,Central,Indore,952.0
+ORD10174,2025-11-13,Desk Lamp,Home Office,1,950,0.05,East,Kolkata,902.5
+ORD10175,2025-08-26,Office Chair,Home Office,3,6200,0.05,East,Bhubaneswar,17670.0
+ORD10176,2025-12-26,Monitor Stand,Home Office,1,1450,0.05,North,Delhi,1377.5
+ORD10177,2025-08-21,Monitor Stand,Home Office,2,1450,0.0,West,Mumbai,2900.0
+ORD10178,2025-10-11,Wireless Mouse,Electronics,5,650,0.15,East,Bhubaneswar,2762.5
+ORD10179,2025-04-29,Office Chair,Home Office,5,6200,0.0,East,Kolkata,31000.0
+ORD10180,2025-01-31,Desk Lamp,Home Office,2,950,0.1,West,Pune,1710.0
+ORD10181,2025-06-12,USB-C Hub,Electronics,5,1850,0.0,Central,Bhopal,9250.0
+ORD10182,2025-01-18,Bluetooth Speaker,Electronics,2,2400,0.05,Central,Bhopal,4560.0
+ORD10183,2025-08-28,Desk Lamp,Home Office,4,950,0.1,West,Ahmedabad,3420.0
+ORD10184,2025-10-20,Desk Lamp,Home Office,2,950,0.0,South,Chennai,1900.0
+ORD10185,2025-03-27,Keyboard,Electronics,5,1200,0.0,West,Ahmedabad,6000.0
+ORD10186,2025-09-05,Backpack,Lifestyle,3,1600,0.0,South,Chennai,4800.0
+ORD10187,2025-08-11,Notebook Set,Stationery,4,280,0.0,Central,Indore,1120.0
+ORD10188,2025-05-08,Office Chair,Home Office,4,6200,0.0,East,Guwahati,24800.0
+ORD10189,2025-06-13,Desk Lamp,Home Office,2,950,0.0,East,Bhubaneswar,1900.0
+ORD10190,2025-03-10,Office Chair,Home Office,4,6200,0.0,Central,Bhopal,24800.0
+ORD10191,2025-06-05,Water Bottle,Lifestyle,5,450,0.15,West,Pune,1912.5
+ORD10192,2025-05-29,USB-C Hub,Electronics,3,1850,0.05,West,Mumbai,5272.5
+ORD10193,2025-11-09,Keyboard,Electronics,4,1200,0.05,Central,Bhopal,4560.0
+ORD10194,2025-12-01,Bluetooth Speaker,Electronics,2,2400,0.0,East,Bhubaneswar,4800.0
+ORD10195,2025-01-31,Keyboard,Electronics,1,1200,0.0,South,Bengaluru,1200.0
+ORD10196,2025-06-15,Wireless Mouse,Electronics,5,650,0.0,South,Bengaluru,3250.0
+ORD10197,2025-11-20,Water Bottle,Lifestyle,5,450,0.1,East,Bhubaneswar,2025.0
+ORD10198,2025-04-14,Backpack,Lifestyle,2,1600,0.0,Central,Nagpur,3200.0
+ORD10199,2025-11-22,Backpack,Lifestyle,5,1600,0.0,South,Hyderabad,8000.0
+ORD10200,2025-08-04,Desk Lamp,Home Office,4,950,0.0,South,Bengaluru,3800.0
+ORD10201,2025-04-20,Office Chair,Home Office,2,6200,0.0,South,Bengaluru,12400.0
+ORD10202,2025-04-14,Office Chair,Home Office,1,6200,0.1,North,Jaipur,5580.0
+ORD10203,2025-08-20,Backpack,Lifestyle,3,1600,0.0,West,Ahmedabad,4800.0
+ORD10204,2025-09-04,Monitor Stand,Home Office,2,1450,0.1,East,Guwahati,2610.0
+ORD10205,2025-06-21,USB-C Hub,Electronics,1,1850,0.05,West,Mumbai,1757.5
+ORD10206,2025-08-27,Keyboard,Electronics,2,1200,0.0,East,Guwahati,2400.0
+ORD10207,2025-02-20,Monitor Stand,Home Office,1,1450,0.15,East,Guwahati,1232.5
+ORD10208,2025-01-15,Keyboard,Electronics,1,1200,0.0,South,Chennai,1200.0
+ORD10209,2025-04-07,Monitor Stand,Home Office,3,1450,0.0,East,Kolkata,4350.0
+ORD10210,2025-02-10,Wireless Mouse,Electronics,4,650,0.0,Central,Indore,2600.0
+ORD10211,2025-06-13,Office Chair,Home Office,2,6200,0.0,West,Pune,12400.0
+ORD10212,2025-06-02,Bluetooth Speaker,Electronics,1,2400,0.0,South,Chennai,2400.0
+ORD10213,2025-03-01,Water Bottle,Lifestyle,1,450,0.0,Central,Bhopal,450.0
+ORD10214,2025-05-02,Water Bottle,Lifestyle,3,450,0.1,North,Jaipur,1215.0
+ORD10215,2025-07-13,Water Bottle,Lifestyle,2,450,0.0,Central,Indore,900.0
+ORD10216,2025-06-25,USB-C Hub,Electronics,5,1850,0.0,Central,Nagpur,9250.0
+ORD10217,2025-04-01,Desk Lamp,Home Office,5,950,0.0,South,Bengaluru,4750.0
+ORD10218,2025-09-17,Water Bottle,Lifestyle,1,450,0.0,Central,Bhopal,450.0
+ORD10219,2025-01-08,Bluetooth Speaker,Electronics,5,2400,0.0,North,Chandigarh,12000.0
+ORD10220,2025-01-12,Keyboard,Electronics,1,1200,0.05,Central,Bhopal,1140.0
+ORD10221,2025-02-02,Water Bottle,Lifestyle,3,450,0.05,South,Hyderabad,1282.5
+ORD10222,2025-01-02,Office Chair,Home Office,2,6200,0.05,East,Guwahati,11780.0
+ORD10223,2025-11-24,Water Bottle,Lifestyle,4,450,0.1,North,Delhi,1620.0
+ORD10224,2025-12-02,USB-C Hub,Electronics,3,1850,0.05,South,Bengaluru,5272.5
+ORD10225,2025-01-29,Monitor Stand,Home Office,2,1450,0.1,Central,Bhopal,2610.0
+ORD10226,2025-10-19,Bluetooth Speaker,Electronics,1,2400,0.0,East,Bhubaneswar,2400.0
+ORD10227,2025-08-21,Backpack,Lifestyle,2,1600,0.0,East,Guwahati,3200.0
+ORD10228,2025-05-07,Wireless Mouse,Electronics,2,650,0.0,West,Mumbai,1300.0
+ORD10229,2025-11-05,Notebook Set,Stationery,4,280,0.05,West,Ahmedabad,1064.0
+ORD10230,2025-11-21,Bluetooth Speaker,Electronics,1,2400,0.0,North,Jaipur,2400.0
+ORD10231,2025-09-02,Desk Lamp,Home Office,4,950,0.0,North,Chandigarh,3800.0
+ORD10232,2025-12-28,Backpack,Lifestyle,2,1600,0.0,North,Delhi,3200.0
+ORD10233,2025-07-30,Backpack,Lifestyle,3,1600,0.0,Central,Indore,4800.0
+ORD10234,2025-11-18,Office Chair,Home Office,3,6200,0.05,North,Jaipur,17670.0
+ORD10235,2025-09-21,Keyboard,Electronics,1,1200,0.05,South,Chennai,1140.0
+ORD10236,2025-08-31,USB-C Hub,Electronics,5,1850,0.0,South,Hyderabad,9250.0
+ORD10237,2025-02-27,Wireless Mouse,Electronics,2,650,0.1,East,Guwahati,1170.0
+ORD10238,2025-08-11,USB-C Hub,Electronics,1,1850,0.0,West,Pune,1850.0
+ORD10239,2025-07-14,Desk Lamp,Home Office,4,950,0.05,West,Mumbai,3610.0
+ORD10240,2025-12-25,Desk Lamp,Home Office,1,950,0.0,West,Pune,950.0
+ORD10241,2025-01-13,Monitor Stand,Home Office,4,1450,0.0,North,Jaipur,5800.0
+ORD10242,2025-02-04,Water Bottle,Lifestyle,4,450,0.0,Central,Nagpur,1800.0
+ORD10243,2025-06-21,Keyboard,Electronics,1,1200,0.15,West,Mumbai,1020.0
+ORD10244,2025-03-14,Keyboard,Electronics,5,1200,0.1,West,Ahmedabad,5400.0
+ORD10245,2025-05-06,USB-C Hub,Electronics,3,1850,0.05,South,Bengaluru,5272.5
+ORD10246,2025-05-19,Office Chair,Home Office,3,6200,0.05,West,Pune,17670.0
+ORD10247,2025-07-14,Notebook Set,Stationery,4,280,0.05,West,Pune,1064.0
+ORD10248,2025-11-26,Keyboard,Electronics,4,1200,0.1,West,Ahmedabad,4320.0
+ORD10249,2025-01-02,Backpack,Lifestyle,2,1600,0.05,North,Jaipur,3040.0
+ORD10250,2025-12-24,Wireless Mouse,Electronics,5,650,0.05,South,Bengaluru,3087.5
+ORD10251,2025-08-18,Monitor Stand,Home Office,2,1450,0.0,Central,Indore,2900.0
+ORD10252,2025-08-01,Notebook Set,Stationery,2,280,0.05,East,Bhubaneswar,532.0
+ORD10253,2025-07-04,Backpack,Lifestyle,3,1600,0.0,Central,Indore,4800.0
+ORD10254,2025-05-24,Bluetooth Speaker,Electronics,4,2400,0.0,South,Chennai,9600.0
+ORD10255,2025-01-18,Bluetooth Speaker,Electronics,2,2400,0.15,West,Ahmedabad,4080.0
+ORD10256,2025-02-06,USB-C Hub,Electronics,3,1850,0.1,North,Chandigarh,4995.0
+ORD10257,2025-06-24,Bluetooth Speaker,Electronics,2,2400,0.0,South,Bengaluru,4800.0
+ORD10258,2025-06-20,Backpack,Lifestyle,3,1600,0.0,North,Delhi,4800.0
+ORD10259,2025-02-02,Wireless Mouse,Electronics,5,650,0.05,East,Guwahati,3087.5
+ORD10260,2025-02-10,Water Bottle,Lifestyle,2,450,0.0,Central,Bhopal,900.0
+ORD10261,2025-04-21,Bluetooth Speaker,Electronics,5,2400,0.1,West,Mumbai,10800.0
+ORD10262,2025-12-25,Monitor Stand,Home Office,2,1450,0.0,West,Ahmedabad,2900.0
+ORD10263,2025-12-10,Water Bottle,Lifestyle,2,450,0.05,North,Jaipur,855.0
+ORD10264,2025-11-05,Wireless Mouse,Electronics,4,650,0.0,Central,Indore,2600.0
+ORD10265,2025-01-30,Backpack,Lifestyle,2,1600,0.0,North,Delhi,3200.0
+ORD10266,2025-08-02,Office Chair,Home Office,3,6200,0.0,South,Hyderabad,18600.0
+ORD10267,2025-11-01,Office Chair,Home Office,3,6200,0.1,South,Chennai,16740.0
+ORD10268,2025-03-17,Desk Lamp,Home Office,4,950,0.0,North,Chandigarh,3800.0
+ORD10269,2025-09-23,USB-C Hub,Electronics,1,1850,0.0,Central,Bhopal,1850.0
+ORD10270,2025-03-07,Office Chair,Home Office,4,6200,0.0,West,Pune,24800.0
+ORD10271,2025-11-17,Keyboard,Electronics,4,1200,0.1,South,Bengaluru,4320.0
+ORD10272,2025-05-04,Office Chair,Home Office,3,6200,0.0,West,Pune,18600.0
+ORD10273,2025-04-19,Bluetooth Speaker,Electronics,1,2400,0.1,South,Chennai,2160.0
+ORD10274,2025-10-11,Office Chair,Home Office,2,6200,0.0,North,Jaipur,12400.0
+ORD10275,2025-05-24,Water Bottle,Lifestyle,3,450,0.0,East,Bhubaneswar,1350.0
+ORD10276,2025-02-15,Keyboard,Electronics,1,1200,0.0,South,Hyderabad,1200.0
+ORD10277,2025-02-23,Office Chair,Home Office,1,6200,0.05,Central,Nagpur,5890.0
+ORD10278,2025-04-03,USB-C Hub,Electronics,5,1850,0.0,North,Delhi,9250.0
+ORD10279,2025-01-01,Keyboard,Electronics,2,1200,0.05,Central,Bhopal,2280.0
+ORD10280,2025-05-27,Water Bottle,Lifestyle,3,450,0.0,Central,Indore,1350.0
+ORD10281,2025-02-22,Office Chair,Home Office,5,6200,0.05,Central,Indore,29450.0
+ORD10282,2025-02-25,Water Bottle,Lifestyle,5,450,0.0,Central,Nagpur,2250.0
+ORD10283,2025-12-07,Backpack,Lifestyle,2,1600,0.1,North,Jaipur,2880.0
+ORD10284,2025-10-02,Notebook Set,Stationery,4,280,0.0,North,Chandigarh,1120.0
+ORD10285,2025-07-13,USB-C Hub,Electronics,3,1850,0.05,Central,Nagpur,5272.5
+ORD10286,2025-12-29,Wireless Mouse,Electronics,2,650,0.0,East,Kolkata,1300.0
+ORD10287,2025-10-19,Bluetooth Speaker,Electronics,1,2400,0.0,East,Guwahati,2400.0
+ORD10288,2025-05-24,Notebook Set,Stationery,1,280,0.0,East,Guwahati,280.0
+ORD10289,2025-09-20,Water Bottle,Lifestyle,3,450,0.05,West,Pune,1282.5
+ORD10290,2025-06-22,Backpack,Lifestyle,4,1600,0.0,North,Chandigarh,6400.0
+ORD10291,2025-02-03,Backpack,Lifestyle,4,1600,0.1,North,Jaipur,5760.0
+ORD10292,2025-06-14,Wireless Mouse,Electronics,2,650,0.05,Central,Nagpur,1235.0
+ORD10293,2025-06-15,USB-C Hub,Electronics,3,1850,0.05,Central,Bhopal,5272.5
+ORD10294,2025-12-12,Bluetooth Speaker,Electronics,4,2400,0.05,South,Bengaluru,9120.0
+ORD10295,2025-11-23,Bluetooth Speaker,Electronics,3,2400,0.05,East,Bhubaneswar,6840.0
+ORD10296,2025-11-28,Backpack,Lifestyle,2,1600,0.05,West,Pune,3040.0
+ORD10297,2025-09-12,Water Bottle,Lifestyle,3,450,0.0,South,Chennai,1350.0
+ORD10298,2025-02-03,Keyboard,Electronics,2,1200,0.05,Central,Nagpur,2280.0
+ORD10299,2025-04-22,Desk Lamp,Home Office,1,950,0.0,West,Ahmedabad,950.0
+ORD10300,2025-10-12,Keyboard,Electronics,5,1200,0.0,North,Chandigarh,6000.0
+ORD10301,2025-03-04,Monitor Stand,Home Office,1,1450,0.0,West,Ahmedabad,1450.0
+ORD10302,2025-04-14,Keyboard,Electronics,2,1200,0.1,South,Hyderabad,2160.0
+ORD10303,2025-12-17,Desk Lamp,Home Office,3,950,0.05,South,Hyderabad,2707.5
+ORD10304,2025-08-11,Monitor Stand,Home Office,4,1450,0.05,East,Kolkata,5510.0
+ORD10305,2025-09-20,Wireless Mouse,Electronics,5,650,0.0,South,Bengaluru,3250.0
+ORD10306,2025-01-09,Notebook Set,Stationery,3,280,0.1,East,Bhubaneswar,756.0
+ORD10307,2025-05-13,Monitor Stand,Home Office,3,1450,0.1,West,Ahmedabad,3915.0
+ORD10308,2025-04-28,Office Chair,Home Office,5,6200,0.0,South,Bengaluru,31000.0
+ORD10309,2025-10-24,Water Bottle,Lifestyle,2,450,0.0,West,Pune,900.0
+ORD10310,2025-12-04,Monitor Stand,Home Office,2,1450,0.15,Central,Nagpur,2465.0
+ORD10311,2025-12-30,Wireless Mouse,Electronics,4,650,0.1,West,Mumbai,2340.0
+ORD10312,2025-06-16,Water Bottle,Lifestyle,4,450,0.05,West,Mumbai,1710.0
+ORD10313,2025-04-22,Notebook Set,Stationery,2,280,0.05,South,Bengaluru,532.0
+ORD10314,2025-03-21,Water Bottle,Lifestyle,4,450,0.1,South,Hyderabad,1620.0
+ORD10315,2025-05-14,Backpack,Lifestyle,1,1600,0.0,North,Jaipur,1600.0
+ORD10316,2025-11-03,Desk Lamp,Home Office,2,950,0.1,North,Delhi,1710.0
+ORD10317,2025-02-12,Notebook Set,Stationery,2,280,0.15,North,Delhi,476.0
+ORD10318,2025-02-26,Keyboard,Electronics,1,1200,0.05,Central,Indore,1140.0
+ORD10319,2025-04-16,Office Chair,Home Office,5,6200,0.0,Central,Nagpur,31000.0
+ORD10320,2025-10-16,Keyboard,Electronics,2,1200,0.1,East,Kolkata,2160.0
+ORD10321,2025-06-15,USB-C Hub,Electronics,1,1850,0.1,West,Pune,1665.0
+ORD10322,2025-06-04,Keyboard,Electronics,3,1200,0.0,North,Jaipur,3600.0
+ORD10323,2025-10-18,USB-C Hub,Electronics,4,1850,0.15,West,Mumbai,6290.0
+ORD10324,2025-07-08,Monitor Stand,Home Office,1,1450,0.05,North,Delhi,1377.5
+ORD10325,2025-04-27,Keyboard,Electronics,2,1200,0.0,Central,Bhopal,2400.0
+ORD10326,2025-01-19,Water Bottle,Lifestyle,2,450,0.0,South,Hyderabad,900.0
+ORD10327,2025-09-06,Bluetooth Speaker,Electronics,5,2400,0.1,West,Ahmedabad,10800.0
+ORD10328,2025-04-28,Water Bottle,Lifestyle,2,450,0.1,South,Hyderabad,810.0
+ORD10329,2025-03-23,Keyboard,Electronics,5,1200,0.0,East,Bhubaneswar,6000.0
+ORD10330,2025-02-05,Office Chair,Home Office,2,6200,0.0,Central,Bhopal,12400.0
+ORD10331,2025-07-06,USB-C Hub,Electronics,1,1850,0.0,North,Delhi,1850.0
+ORD10332,2025-10-10,Water Bottle,Lifestyle,1,450,0.05,Central,Bhopal,427.5
+ORD10333,2025-05-05,Desk Lamp,Home Office,1,950,0.0,Central,Bhopal,950.0
+ORD10334,2025-10-28,Office Chair,Home Office,3,6200,0.1,South,Bengaluru,16740.0
+ORD10335,2025-06-04,Wireless Mouse,Electronics,2,650,0.05,North,Jaipur,1235.0
+ORD10336,2025-10-02,USB-C Hub,Electronics,2,1850,0.1,South,Bengaluru,3330.0
+ORD10337,2025-04-23,Desk Lamp,Home Office,2,950,0.0,East,Bhubaneswar,1900.0
+ORD10338,2025-10-02,USB-C Hub,Electronics,5,1850,0.0,West,Mumbai,9250.0
+ORD10339,2025-03-01,Bluetooth Speaker,Electronics,1,2400,0.1,North,Delhi,2160.0
+ORD10340,2025-12-28,Bluetooth Speaker,Electronics,5,2400,0.05,West,Mumbai,11400.0
+ORD10341,2025-12-02,Keyboard,Electronics,2,1200,0.1,East,Guwahati,2160.0
+ORD10342,2025-11-15,Monitor Stand,Home Office,3,1450,0.0,Central,Bhopal,4350.0
+ORD10343,2025-12-12,Water Bottle,Lifestyle,2,450,0.05,West,Mumbai,855.0
+ORD10344,2025-07-21,Backpack,Lifestyle,2,1600,0.05,West,Ahmedabad,3040.0
+ORD10345,2025-07-13,Water Bottle,Lifestyle,1,450,0.05,North,Jaipur,427.5
+ORD10346,2025-04-05,Water Bottle,Lifestyle,2,450,0.1,West,Pune,810.0
+ORD10347,2025-05-08,Keyboard,Electronics,3,1200,0.0,Central,Nagpur,3600.0
+ORD10348,2025-07-10,USB-C Hub,Electronics,1,1850,0.05,North,Delhi,1757.5
+ORD10349,2025-11-05,Notebook Set,Stationery,1,280,0.0,West,Mumbai,280.0
+ORD10350,2025-11-23,USB-C Hub,Electronics,4,1850,0.0,East,Bhubaneswar,7400.0
+ORD10351,2025-02-04,Office Chair,Home Office,3,6200,0.0,Central,Nagpur,18600.0
+ORD10352,2025-01-22,Monitor Stand,Home Office,2,1450,0.05,East,Kolkata,2755.0
+ORD10353,2025-04-20,Water Bottle,Lifestyle,4,450,0.0,North,Chandigarh,1800.0
+ORD10354,2025-03-17,Wireless Mouse,Electronics,1,650,0.0,East,Bhubaneswar,650.0
+ORD10355,2025-08-26,Wireless Mouse,Electronics,5,650,0.0,North,Jaipur,3250.0
+ORD10356,2025-01-21,Bluetooth Speaker,Electronics,3,2400,0.0,South,Bengaluru,7200.0
+ORD10357,2025-06-02,Monitor Stand,Home Office,2,1450,0.1,West,Mumbai,2610.0
+ORD10358,2025-02-06,Monitor Stand,Home Office,4,1450,0.0,West,Mumbai,5800.0
+ORD10359,2025-05-29,Water Bottle,Lifestyle,1,450,0.1,West,Ahmedabad,405.0
+ORD10360,2025-10-27,Desk Lamp,Home Office,4,950,0.15,North,Jaipur,3230.0
+ORD10361,2025-03-18,Water Bottle,Lifestyle,3,450,0.0,North,Jaipur,1350.0
+ORD10362,2025-07-30,Monitor Stand,Home Office,5,1450,0.0,North,Chandigarh,7250.0
+ORD10363,2025-04-30,Office Chair,Home Office,3,6200,0.0,Central,Bhopal,18600.0
+ORD10364,2025-05-19,Monitor Stand,Home Office,5,1450,0.05,Central,Indore,6887.5
+ORD10365,2025-08-27,Water Bottle,Lifestyle,2,450,0.0,North,Chandigarh,900.0
+ORD10366,2025-11-13,Keyboard,Electronics,1,1200,0.0,West,Pune,1200.0
+ORD10367,2025-06-10,Notebook Set,Stationery,3,280,0.05,East,Bhubaneswar,798.0
+ORD10368,2025-12-07,Monitor Stand,Home Office,4,1450,0.0,Central,Indore,5800.0
+ORD10369,2025-12-20,USB-C Hub,Electronics,3,1850,0.0,East,Kolkata,5550.0
+ORD10370,2025-07-22,Notebook Set,Stationery,2,280,0.0,South,Chennai,560.0
+ORD10371,2025-07-14,Wireless Mouse,Electronics,1,650,0.0,South,Bengaluru,650.0
+ORD10372,2025-05-23,Desk Lamp,Home Office,5,950,0.05,Central,Bhopal,4512.5
+ORD10373,2025-07-14,Desk Lamp,Home Office,2,950,0.1,West,Ahmedabad,1710.0
+ORD10374,2025-08-07,Monitor Stand,Home Office,1,1450,0.0,North,Chandigarh,1450.0
+ORD10375,2025-11-06,Notebook Set,Stationery,2,280,0.1,Central,Nagpur,504.0
+ORD10376,2025-01-02,Backpack,Lifestyle,4,1600,0.05,Central,Bhopal,6080.0
+ORD10377,2025-01-31,Monitor Stand,Home Office,1,1450,0.05,East,Kolkata,1377.5
+ORD10378,2025-07-01,Office Chair,Home Office,2,6200,0.0,South,Bengaluru,12400.0
+ORD10379,2025-12-08,Backpack,Lifestyle,2,1600,0.1,West,Ahmedabad,2880.0
+ORD10380,2025-07-26,Bluetooth Speaker,Electronics,1,2400,0.0,Central,Bhopal,2400.0
+ORD10381,2025-02-24,Water Bottle,Lifestyle,3,450,0.0,West,Mumbai,1350.0
+ORD10382,2025-12-18,Monitor Stand,Home Office,4,1450,0.0,North,Chandigarh,5800.0
+ORD10383,2025-12-18,Monitor Stand,Home Office,5,1450,0.0,East,Kolkata,7250.0
+ORD10384,2025-10-24,Keyboard,Electronics,3,1200,0.05,South,Bengaluru,3420.0
+ORD10385,2025-09-24,Notebook Set,Stationery,4,280,0.0,Central,Nagpur,1120.0
+ORD10386,2025-06-02,Bluetooth Speaker,Electronics,1,2400,0.1,North,Delhi,2160.0
+ORD10387,2025-01-26,USB-C Hub,Electronics,2,1850,0.0,Central,Nagpur,3700.0
+ORD10388,2025-01-09,Office Chair,Home Office,5,6200,0.0,North,Jaipur,31000.0
+ORD10389,2025-07-31,Water Bottle,Lifestyle,1,450,0.05,West,Mumbai,427.5
+ORD10390,2025-08-14,Bluetooth Speaker,Electronics,1,2400,0.0,West,Mumbai,2400.0
+ORD10391,2025-12-06,Monitor Stand,Home Office,2,1450,0.0,East,Bhubaneswar,2900.0
+ORD10392,2025-05-06,Keyboard,Electronics,1,1200,0.1,East,Kolkata,1080.0
+ORD10393,2025-03-23,Keyboard,Electronics,5,1200,0.15,East,Kolkata,5100.0
+ORD10394,2025-08-26,Wireless Mouse,Electronics,5,650,0.05,East,Guwahati,3087.5
+ORD10395,2025-02-18,Bluetooth Speaker,Electronics,3,2400,0.0,East,Kolkata,7200.0
+ORD10396,2025-12-29,Backpack,Lifestyle,3,1600,0.0,South,Hyderabad,4800.0
+ORD10397,2025-07-18,USB-C Hub,Electronics,2,1850,0.1,West,Pune,3330.0
+ORD10398,2025-12-08,Wireless Mouse,Electronics,4,650,0.0,South,Hyderabad,2600.0
+ORD10399,2025-01-02,USB-C Hub,Electronics,5,1850,0.0,North,Chandigarh,9250.0
+ORD10400,2025-12-01,Backpack,Lifestyle,5,1600,0.0,North,Jaipur,8000.0
+ORD10401,2025-12-28,Desk Lamp,Home Office,1,950,0.15,East,Kolkata,807.5
+ORD10402,2025-03-11,Bluetooth Speaker,Electronics,3,2400,0.15,West,Mumbai,6120.0
+ORD10403,2025-09-03,Keyboard,Electronics,5,1200,0.05,North,Jaipur,5700.0
+ORD10404,2025-12-23,Office Chair,Home Office,4,6200,0.1,North,Chandigarh,22320.0
+ORD10405,2025-12-03,Notebook Set,Stationery,4,280,0.0,North,Jaipur,1120.0
+ORD10406,2025-11-25,Backpack,Lifestyle,2,1600,0.05,Central,Nagpur,3040.0
+ORD10407,2025-06-16,Desk Lamp,Home Office,3,950,0.0,East,Kolkata,2850.0
+ORD10408,2025-05-23,Bluetooth Speaker,Electronics,1,2400,0.0,North,Delhi,2400.0
+ORD10409,2025-09-22,Backpack,Lifestyle,3,1600,0.1,West,Ahmedabad,4320.0
+ORD10410,2025-01-13,Notebook Set,Stationery,2,280,0.0,North,Delhi,560.0
+ORD10411,2025-10-26,USB-C Hub,Electronics,2,1850,0.0,Central,Indore,3700.0
+ORD10412,2025-12-23,Monitor Stand,Home Office,1,1450,0.0,Central,Bhopal,1450.0
+ORD10413,2025-12-07,Bluetooth Speaker,Electronics,1,2400,0.0,North,Delhi,2400.0
+ORD10414,2025-11-30,Backpack,Lifestyle,2,1600,0.05,South,Bengaluru,3040.0
+ORD10415,2025-07-05,Desk Lamp,Home Office,5,950,0.05,South,Bengaluru,4512.5
+ORD10416,2025-12-13,Office Chair,Home Office,1,6200,0.0,West,Pune,6200.0
+ORD10417,2025-05-29,Water Bottle,Lifestyle,3,450,0.1,South,Hyderabad,1215.0
+ORD10418,2025-10-09,Bluetooth Speaker,Electronics,1,2400,0.0,South,Bengaluru,2400.0
+ORD10419,2025-03-09,Notebook Set,Stationery,4,280,0.05,South,Chennai,1064.0
+ORD10420,2025-03-25,Water Bottle,Lifestyle,4,450,0.0,Central,Nagpur,1800.0
+ORD10421,2025-10-06,Desk Lamp,Home Office,1,950,0.0,Central,Indore,950.0
+ORD10422,2025-07-09,Water Bottle,Lifestyle,1,450,0.0,East,Bhubaneswar,450.0
+ORD10423,2025-02-06,USB-C Hub,Electronics,3,1850,0.0,Central,Nagpur,5550.0
+ORD10424,2025-01-25,Water Bottle,Lifestyle,4,450,0.0,Central,Indore,1800.0
+ORD10425,2025-08-12,Desk Lamp,Home Office,1,950,0.15,West,Mumbai,807.5
+ORD10426,2025-11-24,Water Bottle,Lifestyle,2,450,0.0,East,Bhubaneswar,900.0
+ORD10427,2025-09-20,Office Chair,Home Office,4,6200,0.1,Central,Nagpur,22320.0
+ORD10428,2025-08-21,Water Bottle,Lifestyle,1,450,0.05,East,Guwahati,427.5
+ORD10429,2025-06-08,Bluetooth Speaker,Electronics,4,2400,0.05,South,Hyderabad,9120.0
+ORD10430,2025-05-16,Monitor Stand,Home Office,3,1450,0.1,West,Pune,3915.0
+ORD10431,2025-01-17,Bluetooth Speaker,Electronics,4,2400,0.0,East,Bhubaneswar,9600.0
+ORD10432,2025-09-29,USB-C Hub,Electronics,2,1850,0.0,East,Kolkata,3700.0
+ORD10433,2025-02-11,Bluetooth Speaker,Electronics,4,2400,0.1,West,Ahmedabad,8640.0
+ORD10434,2025-02-10,USB-C Hub,Electronics,1,1850,0.0,East,Guwahati,1850.0
+ORD10435,2025-05-25,USB-C Hub,Electronics,2,1850,0.0,North,Delhi,3700.0
+ORD10436,2025-10-05,Office Chair,Home Office,1,6200,0.0,West,Ahmedabad,6200.0
+ORD10437,2025-10-15,Desk Lamp,Home Office,3,950,0.0,South,Bengaluru,2850.0
+ORD10438,2025-04-23,USB-C Hub,Electronics,2,1850,0.05,South,Chennai,3515.0
+ORD10439,2025-02-24,Office Chair,Home Office,1,6200,0.0,West,Mumbai,6200.0
+ORD10440,2025-10-01,Desk Lamp,Home Office,1,950,0.0,East,Guwahati,950.0
+ORD10441,2025-04-12,Water Bottle,Lifestyle,2,450,0.0,Central,Bhopal,900.0
+ORD10442,2025-06-20,Keyboard,Electronics,2,1200,0.0,South,Bengaluru,2400.0
+ORD10443,2025-03-05,Monitor Stand,Home Office,2,1450,0.0,West,Pune,2900.0
+ORD10444,2025-06-10,Keyboard,Electronics,4,1200,0.0,North,Delhi,4800.0
+ORD10445,2025-07-16,Monitor Stand,Home Office,4,1450,0.1,South,Bengaluru,5220.0
+ORD10446,2025-08-23,Water Bottle,Lifestyle,1,450,0.15,West,Ahmedabad,382.5
+ORD10447,2025-06-10,Water Bottle,Lifestyle,5,450,0.1,West,Pune,2025.0
+ORD10448,2025-06-18,Desk Lamp,Home Office,4,950,0.0,South,Chennai,3800.0
+ORD10449,2025-06-21,Backpack,Lifestyle,3,1600,0.0,East,Bhubaneswar,4800.0
+ORD10450,2025-07-21,Backpack,Lifestyle,4,1600,0.0,West,Ahmedabad,6400.0
+ORD10451,2025-03-13,Desk Lamp,Home Office,4,950,0.1,South,Hyderabad,3420.0
+ORD10452,2025-11-15,Monitor Stand,Home Office,1,1450,0.0,West,Ahmedabad,1450.0
+ORD10453,2025-10-01,Keyboard,Electronics,2,1200,0.05,East,Bhubaneswar,2280.0
+ORD10454,2025-05-06,Monitor Stand,Home Office,5,1450,0.0,East,Bhubaneswar,7250.0
+ORD10455,2025-03-23,USB-C Hub,Electronics,1,1850,0.0,North,Jaipur,1850.0
+ORD10456,2025-05-28,Monitor Stand,Home Office,1,1450,0.05,West,Ahmedabad,1377.5
+ORD10457,2025-09-28,Notebook Set,Stationery,1,280,0.1,North,Chandigarh,252.0
+ORD10458,2025-11-30,USB-C Hub,Electronics,4,1850,0.05,Central,Bhopal,7030.0
+ORD10459,2025-06-03,Monitor Stand,Home Office,2,1450,0.0,Central,Indore,2900.0
+ORD10460,2025-04-07,Monitor Stand,Home Office,1,1450,0.0,East,Bhubaneswar,1450.0
+ORD10461,2025-10-11,Notebook Set,Stationery,4,280,0.1,South,Bengaluru,1008.0
+ORD10462,2025-11-01,Bluetooth Speaker,Electronics,5,2400,0.0,West,Mumbai,12000.0
+ORD10463,2025-05-13,Backpack,Lifestyle,5,1600,0.0,East,Kolkata,8000.0
+ORD10464,2025-07-09,USB-C Hub,Electronics,4,1850,0.0,Central,Nagpur,7400.0
+ORD10465,2025-05-04,Keyboard,Electronics,4,1200,0.0,South,Chennai,4800.0
+ORD10466,2025-03-13,Keyboard,Electronics,3,1200,0.0,North,Jaipur,3600.0
+ORD10467,2025-07-12,Desk Lamp,Home Office,4,950,0.05,Central,Bhopal,3610.0
+ORD10468,2025-05-31,Monitor Stand,Home Office,4,1450,0.1,North,Jaipur,5220.0
+ORD10469,2025-12-29,Wireless Mouse,Electronics,4,650,0.1,South,Hyderabad,2340.0
+ORD10470,2025-06-20,Wireless Mouse,Electronics,1,650,0.0,East,Kolkata,650.0
+ORD10471,2025-03-28,Water Bottle,Lifestyle,2,450,0.1,East,Kolkata,810.0
+ORD10472,2025-10-20,Monitor Stand,Home Office,4,1450,0.0,East,Kolkata,5800.0
+ORD10473,2025-04-11,Keyboard,Electronics,1,1200,0.1,South,Bengaluru,1080.0
+ORD10474,2025-03-24,Water Bottle,Lifestyle,3,450,0.0,Central,Nagpur,1350.0
+ORD10475,2025-02-01,USB-C Hub,Electronics,1,1850,0.05,North,Jaipur,1757.5
+ORD10476,2025-03-18,Desk Lamp,Home Office,2,950,0.1,North,Chandigarh,1710.0
+ORD10477,2025-01-27,USB-C Hub,Electronics,2,1850,0.0,Central,Nagpur,3700.0
+ORD10478,2025-04-22,Office Chair,Home Office,1,6200,0.1,East,Bhubaneswar,5580.0
+ORD10479,2025-02-14,Notebook Set,Stationery,4,280,0.1,North,Delhi,1008.0
+ORD10480,2025-06-11,Desk Lamp,Home Office,1,950,0.0,Central,Nagpur,950.0
+ORD10481,2025-01-17,Monitor Stand,Home Office,5,1450,0.05,West,Pune,6887.5
+ORD10482,2025-02-13,USB-C Hub,Electronics,5,1850,0.0,East,Kolkata,9250.0
+ORD10483,2025-07-04,Notebook Set,Stationery,3,280,0.0,East,Guwahati,840.0
+ORD10484,2025-11-30,Desk Lamp,Home Office,4,950,0.05,Central,Bhopal,3610.0
+ORD10485,2025-04-03,USB-C Hub,Electronics,3,1850,0.0,West,Pune,5550.0
+ORD10486,2025-12-17,Desk Lamp,Home Office,1,950,0.1,East,Guwahati,855.0
+ORD10487,2025-05-24,Keyboard,Electronics,2,1200,0.05,Central,Indore,2280.0
+ORD10488,2025-12-27,Water Bottle,Lifestyle,2,450,0.0,North,Delhi,900.0
+ORD10489,2025-02-05,Notebook Set,Stationery,2,280,0.1,Central,Indore,504.0
+ORD10490,2025-12-24,Bluetooth Speaker,Electronics,3,2400,0.0,West,Ahmedabad,7200.0
+ORD10491,2025-03-17,USB-C Hub,Electronics,2,1850,0.05,West,Mumbai,3515.0
+ORD10492,2025-10-30,Notebook Set,Stationery,5,280,0.0,Central,Bhopal,1400.0
+ORD10493,2025-04-27,Monitor Stand,Home Office,3,1450,0.0,West,Pune,4350.0
+ORD10494,2025-05-08,Wireless Mouse,Electronics,5,650,0.0,East,Guwahati,3250.0
+ORD10495,2025-06-01,Office Chair,Home Office,5,6200,0.0,South,Bengaluru,31000.0
+ORD10496,2025-04-05,Desk Lamp,Home Office,3,950,0.05,East,Guwahati,2707.5
+ORD10497,2025-04-19,Desk Lamp,Home Office,2,950,0.0,Central,Indore,1900.0
+ORD10498,2025-03-31,Desk Lamp,Home Office,4,950,0.0,West,Mumbai,3800.0
+ORD10499,2025-06-11,Bluetooth Speaker,Electronics,4,2400,0.05,Central,Indore,9120.0
+ORD10500,2025-07-14,Desk Lamp,Home Office,1,950,0.0,Central,Indore,950.0
+ORD10501,2025-04-24,Wireless Mouse,Electronics,2,650,0.1,West,Ahmedabad,1170.0
+ORD10502,2025-05-08,Office Chair,Home Office,5,6200,0.0,North,Jaipur,31000.0
+ORD10503,2025-03-03,USB-C Hub,Electronics,5,1850,0.1,Central,Nagpur,8325.0
+ORD10504,2025-03-03,Bluetooth Speaker,Electronics,2,2400,0.0,Central,Bhopal,4800.0
+ORD10505,2025-05-19,Keyboard,Electronics,1,1200,0.15,North,Delhi,1020.0
+ORD10506,2025-02-18,Wireless Mouse,Electronics,3,650,0.05,North,Chandigarh,1852.5
+ORD10507,2025-01-14,Wireless Mouse,Electronics,4,650,0.1,West,Mumbai,2340.0
+ORD10508,2025-07-10,Notebook Set,Stationery,5,280,0.0,East,Guwahati,1400.0
+ORD10509,2025-03-03,Desk Lamp,Home Office,3,950,0.0,South,Bengaluru,2850.0
+ORD10510,2025-04-06,Desk Lamp,Home Office,3,950,0.0,West,Mumbai,2850.0
+ORD10511,2025-09-09,Desk Lamp,Home Office,2,950,0.05,Central,Indore,1805.0
+ORD10512,2025-01-29,Office Chair,Home Office,5,6200,0.0,Central,Nagpur,31000.0
+ORD10513,2025-06-15,Desk Lamp,Home Office,4,950,0.1,South,Chennai,3420.0
+ORD10514,2025-07-27,USB-C Hub,Electronics,2,1850,0.05,Central,Bhopal,3515.0
+ORD10515,2025-06-12,USB-C Hub,Electronics,4,1850,0.05,West,Ahmedabad,7030.0
+ORD10516,2025-09-11,Keyboard,Electronics,4,1200,0.05,South,Hyderabad,4560.0
+ORD10517,2025-10-02,Notebook Set,Stationery,3,280,0.0,North,Jaipur,840.0
+ORD10518,2025-03-23,Wireless Mouse,Electronics,2,650,0.05,Central,Indore,1235.0
+ORD10519,2025-11-05,Desk Lamp,Home Office,5,950,0.0,South,Chennai,4750.0
+ORD10520,2025-06-22,Desk Lamp,Home Office,3,950,0.05,Central,Indore,2707.5
+ORD10521,2025-12-06,Desk Lamp,Home Office,3,950,0.0,Central,Indore,2850.0
+ORD10522,2025-09-27,Notebook Set,Stationery,1,280,0.0,Central,Bhopal,280.0
+ORD10523,2025-07-07,Notebook Set,Stationery,5,280,0.0,East,Bhubaneswar,1400.0
+ORD10524,2025-12-18,Water Bottle,Lifestyle,3,450,0.0,Central,Indore,1350.0
+ORD10525,2025-02-22,Water Bottle,Lifestyle,1,450,0.0,South,Bengaluru,450.0
+ORD10526,2025-10-08,Water Bottle,Lifestyle,3,450,0.0,South,Hyderabad,1350.0
+ORD10527,2025-12-23,USB-C Hub,Electronics,1,1850,0.1,East,Guwahati,1665.0
+ORD10528,2025-08-17,Keyboard,Electronics,1,1200,0.05,East,Kolkata,1140.0
+ORD10529,2025-04-16,Bluetooth Speaker,Electronics,4,2400,0.0,East,Kolkata,9600.0
+ORD10530,2025-07-02,Monitor Stand,Home Office,1,1450,0.1,Central,Nagpur,1305.0
+ORD10531,2025-10-22,Bluetooth Speaker,Electronics,2,2400,0.0,Central,Indore,4800.0
+ORD10532,2025-04-06,USB-C Hub,Electronics,4,1850,0.15,West,Pune,6290.0
+ORD10533,2025-02-09,Wireless Mouse,Electronics,3,650,0.05,Central,Nagpur,1852.5
+ORD10534,2025-12-07,Office Chair,Home Office,2,6200,0.0,East,Kolkata,12400.0
+ORD10535,2025-03-24,Notebook Set,Stationery,2,280,0.0,Central,Bhopal,560.0
+ORD10536,2025-12-26,Monitor Stand,Home Office,5,1450,0.1,East,Guwahati,6525.0
+ORD10537,2025-01-14,Monitor Stand,Home Office,2,1450,0.0,South,Chennai,2900.0
+ORD10538,2025-07-04,Backpack,Lifestyle,3,1600,0.0,North,Jaipur,4800.0
+ORD10539,2025-10-22,Notebook Set,Stationery,2,280,0.0,West,Pune,560.0
+ORD10540,2025-03-10,Keyboard,Electronics,3,1200,0.0,East,Guwahati,3600.0
+ORD10541,2025-02-08,Wireless Mouse,Electronics,4,650,0.05,South,Chennai,2470.0
+ORD10542,2025-04-26,Wireless Mouse,Electronics,1,650,0.05,Central,Bhopal,617.5
+ORD10543,2025-09-08,Office Chair,Home Office,1,6200,0.0,South,Hyderabad,6200.0
+ORD10544,2025-01-08,Backpack,Lifestyle,1,1600,0.0,Central,Nagpur,1600.0
+ORD10545,2025-03-25,Backpack,Lifestyle,3,1600,0.0,West,Pune,4800.0
+ORD10546,2025-10-21,Wireless Mouse,Electronics,4,650,0.0,East,Guwahati,2600.0
+ORD10547,2025-08-05,Backpack,Lifestyle,5,1600,0.0,North,Chandigarh,8000.0
+ORD10548,2025-03-16,Keyboard,Electronics,5,1200,0.05,Central,Indore,5700.0
+ORD10549,2025-12-17,Keyboard,Electronics,5,1200,0.0,East,Bhubaneswar,6000.0
+ORD10550,2025-06-24,Bluetooth Speaker,Electronics,4,2400,0.0,Central,Indore,9600.0
+ORD10551,2025-02-08,Desk Lamp,Home Office,2,950,0.05,North,Jaipur,1805.0
+ORD10552,2025-06-10,Wireless Mouse,Electronics,3,650,0.05,South,Bengaluru,1852.5
+ORD10553,2025-07-10,Notebook Set,Stationery,5,280,0.05,West,Mumbai,1330.0
+ORD10554,2025-06-23,Keyboard,Electronics,4,1200,0.0,Central,Indore,4800.0
+ORD10555,2025-11-12,Keyboard,Electronics,2,1200,0.0,North,Delhi,2400.0
+ORD10556,2025-03-06,Water Bottle,Lifestyle,1,450,0.1,North,Chandigarh,405.0
+ORD10557,2025-08-11,Water Bottle,Lifestyle,5,450,0.0,South,Chennai,2250.0
+ORD10558,2025-12-14,Monitor Stand,Home Office,3,1450,0.1,East,Kolkata,3915.0
+ORD10559,2025-03-13,Desk Lamp,Home Office,5,950,0.15,Central,Bhopal,4037.5
+ORD10560,2025-01-29,Backpack,Lifestyle,1,1600,0.05,West,Ahmedabad,1520.0
+ORD10561,2025-06-25,Monitor Stand,Home Office,3,1450,0.05,West,Pune,4132.5
+ORD10562,2025-09-28,Keyboard,Electronics,4,1200,0.05,West,Mumbai,4560.0
+ORD10563,2025-07-11,Keyboard,Electronics,3,1200,0.0,Central,Indore,3600.0
+ORD10564,2025-12-20,Bluetooth Speaker,Electronics,1,2400,0.0,Central,Nagpur,2400.0
+ORD10565,2025-05-18,Monitor Stand,Home Office,2,1450,0.0,North,Jaipur,2900.0
+ORD10566,2025-09-25,Monitor Stand,Home Office,1,1450,0.1,East,Kolkata,1305.0
+ORD10567,2025-03-14,Notebook Set,Stationery,5,280,0.0,South,Bengaluru,1400.0
+ORD10568,2025-12-05,Notebook Set,Stationery,1,280,0.05,East,Kolkata,266.0
+ORD10569,2025-07-17,Notebook Set,Stationery,1,280,0.0,Central,Nagpur,280.0
+ORD10570,2025-05-05,Notebook Set,Stationery,2,280,0.0,Central,Bhopal,560.0
+ORD10571,2025-02-21,Desk Lamp,Home Office,2,950,0.0,West,Mumbai,1900.0
+ORD10572,2025-07-09,Office Chair,Home Office,2,6200,0.0,West,Ahmedabad,12400.0
+ORD10573,2025-04-02,Office Chair,Home Office,4,6200,0.0,Central,Indore,24800.0
+ORD10574,2025-06-28,Office Chair,Home Office,2,6200,0.0,West,Mumbai,12400.0
+ORD10575,2025-02-18,Keyboard,Electronics,1,1200,0.0,West,Pune,1200.0
+ORD10576,2025-06-10,Keyboard,Electronics,4,1200,0.0,South,Bengaluru,4800.0
+ORD10577,2025-06-05,USB-C Hub,Electronics,1,1850,0.05,South,Chennai,1757.5
+ORD10578,2025-08-26,Bluetooth Speaker,Electronics,4,2400,0.0,South,Chennai,9600.0
+ORD10579,2025-05-03,Water Bottle,Lifestyle,3,450,0.0,South,Hyderabad,1350.0
+ORD10580,2025-05-18,Office Chair,Home Office,5,6200,0.05,North,Jaipur,29450.0
+ORD10581,2025-08-19,Keyboard,Electronics,3,1200,0.0,North,Chandigarh,3600.0
+ORD10582,2025-02-06,Water Bottle,Lifestyle,1,450,0.1,West,Ahmedabad,405.0
+ORD10583,2025-12-24,Bluetooth Speaker,Electronics,4,2400,0.1,North,Chandigarh,8640.0
+ORD10584,2025-10-15,USB-C Hub,Electronics,3,1850,0.1,West,Pune,4995.0
+ORD10585,2025-09-27,Monitor Stand,Home Office,1,1450,0.0,Central,Nagpur,1450.0
+ORD10586,2025-02-23,Backpack,Lifestyle,4,1600,0.15,East,Bhubaneswar,5440.0
+ORD10587,2025-01-29,Keyboard,Electronics,3,1200,0.1,North,Jaipur,3240.0
+ORD10588,2025-06-25,Bluetooth Speaker,Electronics,1,2400,0.0,North,Chandigarh,2400.0
+ORD10589,2025-03-17,Wireless Mouse,Electronics,1,650,0.1,North,Chandigarh,585.0
+ORD10590,2025-07-03,USB-C Hub,Electronics,1,1850,0.0,West,Mumbai,1850.0
+ORD10591,2025-09-24,Wireless Mouse,Electronics,3,650,0.15,Central,Nagpur,1657.5
+ORD10592,2025-07-04,USB-C Hub,Electronics,4,1850,0.0,Central,Nagpur,7400.0
+ORD10593,2025-05-31,Keyboard,Electronics,5,1200,0.0,South,Chennai,6000.0
+ORD10594,2025-12-23,Backpack,Lifestyle,2,1600,0.0,Central,Bhopal,3200.0
+ORD10595,2025-05-28,Keyboard,Electronics,2,1200,0.0,North,Chandigarh,2400.0
+ORD10596,2025-03-08,Notebook Set,Stationery,3,280,0.0,East,Guwahati,840.0
+ORD10597,2025-05-27,Backpack,Lifestyle,2,1600,0.05,South,Bengaluru,3040.0
+ORD10598,2025-05-12,Water Bottle,Lifestyle,1,450,0.05,West,Ahmedabad,427.5
+ORD10599,2025-01-16,USB-C Hub,Electronics,5,1850,0.0,South,Hyderabad,9250.0
+ORD10600,2025-06-30,Wireless Mouse,Electronics,3,650,0.0,East,Kolkata,1950.0
+ORD10601,2025-05-06,Notebook Set,Stationery,1,280,0.1,West,Ahmedabad,252.0
+ORD10602,2025-08-10,Monitor Stand,Home Office,1,1450,0.05,South,Hyderabad,1377.5
+ORD10603,2025-06-28,Notebook Set,Stationery,2,280,0.0,Central,Bhopal,560.0
+ORD10604,2025-07-14,Backpack,Lifestyle,4,1600,0.05,Central,Bhopal,6080.0
+ORD10605,2025-01-27,Bluetooth Speaker,Electronics,5,2400,0.0,North,Delhi,12000.0
+ORD10606,2025-02-09,Wireless Mouse,Electronics,4,650,0.0,Central,Bhopal,2600.0
+ORD10607,2025-05-09,Office Chair,Home Office,2,6200,0.0,North,Chandigarh,12400.0
+ORD10608,2025-05-21,Bluetooth Speaker,Electronics,5,2400,0.0,East,Bhubaneswar,12000.0
+ORD10609,2025-08-09,Bluetooth Speaker,Electronics,1,2400,0.0,North,Delhi,2400.0
+ORD10610,2025-12-28,Desk Lamp,Home Office,2,950,0.0,East,Guwahati,1900.0
+ORD10611,2025-12-07,Desk Lamp,Home Office,2,950,0.1,East,Kolkata,1710.0
+ORD10612,2025-11-05,Desk Lamp,Home Office,3,950,0.0,West,Ahmedabad,2850.0
+ORD10613,2025-09-18,Keyboard,Electronics,5,1200,0.0,West,Mumbai,6000.0
+ORD10614,2025-02-04,Monitor Stand,Home Office,5,1450,0.1,East,Guwahati,6525.0
+ORD10615,2025-04-11,Wireless Mouse,Electronics,4,650,0.0,North,Chandigarh,2600.0
+ORD10616,2025-10-19,Desk Lamp,Home Office,5,950,0.1,West,Pune,4275.0
+ORD10617,2025-10-02,Bluetooth Speaker,Electronics,2,2400,0.0,North,Chandigarh,4800.0
+ORD10618,2025-06-13,Wireless Mouse,Electronics,3,650,0.0,West,Mumbai,1950.0
+ORD10619,2025-01-18,Office Chair,Home Office,5,6200,0.0,East,Guwahati,31000.0
+ORD10620,2025-06-05,Office Chair,Home Office,4,6200,0.0,Central,Bhopal,24800.0
+ORD10621,2025-06-20,Wireless Mouse,Electronics,2,650,0.0,East,Kolkata,1300.0
+ORD10622,2025-05-09,Keyboard,Electronics,4,1200,0.0,West,Pune,4800.0
+ORD10623,2025-12-19,Water Bottle,Lifestyle,2,450,0.15,Central,Bhopal,765.0
+ORD10624,2025-12-20,Desk Lamp,Home Office,3,950,0.0,East,Guwahati,2850.0
+ORD10625,2025-07-23,Monitor Stand,Home Office,1,1450,0.1,East,Kolkata,1305.0
+ORD10626,2025-04-07,Backpack,Lifestyle,1,1600,0.0,South,Hyderabad,1600.0
+ORD10627,2025-05-20,Bluetooth Speaker,Electronics,4,2400,0.0,East,Bhubaneswar,9600.0
+ORD10628,2025-10-25,Backpack,Lifestyle,1,1600,0.0,North,Delhi,1600.0
+ORD10629,2025-01-26,USB-C Hub,Electronics,4,1850,0.0,South,Bengaluru,7400.0
+ORD10630,2025-11-23,Monitor Stand,Home Office,2,1450,0.0,South,Chennai,2900.0
+ORD10631,2025-05-02,Keyboard,Electronics,4,1200,0.0,East,Bhubaneswar,4800.0
+ORD10632,2025-02-08,Keyboard,Electronics,4,1200,0.0,West,Ahmedabad,4800.0
+ORD10633,2025-04-04,Bluetooth Speaker,Electronics,3,2400,0.1,Central,Nagpur,6480.0
+ORD10634,2025-02-11,Wireless Mouse,Electronics,3,650,0.1,Central,Nagpur,1755.0
+ORD10635,2025-04-30,Bluetooth Speaker,Electronics,2,2400,0.0,South,Hyderabad,4800.0
+ORD10636,2025-03-11,Water Bottle,Lifestyle,3,450,0.0,South,Hyderabad,1350.0
+ORD10637,2025-08-12,Water Bottle,Lifestyle,1,450,0.0,West,Mumbai,450.0
+ORD10638,2025-05-04,Notebook Set,Stationery,3,280,0.0,North,Jaipur,840.0
+ORD10639,2025-11-21,Desk Lamp,Home Office,4,950,0.1,Central,Indore,3420.0
+ORD10640,2025-04-27,Keyboard,Electronics,5,1200,0.0,Central,Indore,6000.0
+ORD10641,2025-11-02,Water Bottle,Lifestyle,1,450,0.0,South,Bengaluru,450.0
+ORD10642,2025-05-21,USB-C Hub,Electronics,1,1850,0.0,West,Mumbai,1850.0
+ORD10643,2025-05-01,Bluetooth Speaker,Electronics,2,2400,0.0,West,Ahmedabad,4800.0
+ORD10644,2025-10-09,Backpack,Lifestyle,1,1600,0.05,Central,Indore,1520.0
+ORD10645,2025-04-20,USB-C Hub,Electronics,3,1850,0.1,Central,Nagpur,4995.0
+ORD10646,2025-01-22,Desk Lamp,Home Office,4,950,0.05,South,Bengaluru,3610.0
+ORD10647,2025-10-20,Backpack,Lifestyle,3,1600,0.0,Central,Indore,4800.0
+ORD10648,2025-02-16,Backpack,Lifestyle,4,1600,0.0,North,Chandigarh,6400.0
+ORD10649,2025-11-01,Wireless Mouse,Electronics,5,650,0.05,West,Ahmedabad,3087.5
+ORD10650,2025-10-03,Notebook Set,Stationery,3,280,0.1,East,Guwahati,756.0

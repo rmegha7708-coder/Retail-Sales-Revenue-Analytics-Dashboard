@@ -1,0 +1,19 @@
+PROJECT OVERVIEW
+Project: Retail Sales & Revenue Analytics Dashboard
+
+Objective:
+To analyze retail sales data and present key business metrics in an interactive dashboard.
+
+Technology:
+Python, Streamlit, Pandas, Plotly
+
+Key outputs:
+1. Total revenue
+2. Total orders
+3. Units sold
+4. Average order value
+5. Monthly revenue trend
+6. Category, product and regional performance
+
+Dataset:
+A generated sample dataset with 650 order records covering 2025. The data is synthetic and is intended for demonstration and learning.
